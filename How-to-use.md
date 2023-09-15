@@ -11,9 +11,9 @@ So, GMM was born.
 
 ### How to download?
 At present, the available download channels maintained by me are as follows:
-- [3DM Mod Station](https://mod.3dmgame.com/mod/197445)
+- [3DM Mod](https://mod.3dmgame.com/mod/197445)
 - [GitHub](https://github.com/GlossMod/Gloss-Mod-Manager-info/releases)
-- [Net Disk](https://pan.aoe.top/Tools/GMM)
+- [Nexus Mods](https://www.nexusmods.com/starfield/mods/2464)
 
 In addition, others are not released by me. If you downloaded from other places, I cannot guarantee whether there are Trojan viruses in your file,
 But you can check through the following methods whether you have been hacked by Trojans:
@@ -23,10 +23,10 @@ But you can check through the following methods whether you have been hacked by 
 ![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5ae5a7e2a0.png)
 
 ### How to install?
-Just double-click to run the downloaded `Gloss Mod Manager_1.*.*.exe` program,
-Then follow the normal steps like next, install, finish. 
-You can install it into any directory except `Program Files` and `Program Files (x86)`
-Even if there are Chinese characters and spaces, there should be no problem (in theory).
+* Just run the downloaded `Gloss Mod Manager_1.*.*.exe` program,
+* Then follow the normal steps like next, install, finish. 
+* You can install it into any directory except `Program Files` and `Program Files (x86)`
+* Even if there are Chinese characters and spaces, there should be no problem (in theory).
 
 ### How to run
 After you finish the installation, you can find the GMM program running icon on the desktop and in the Win menu.
