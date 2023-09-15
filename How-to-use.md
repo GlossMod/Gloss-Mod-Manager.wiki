@@ -60,7 +60,7 @@ Here, I take the game "Starfield" as an example.
 
 > Before starting to install the Mod, I need to say a few words:
 > - First, GMM will automatically identify the types of Mods added to the manager. You should not modify these types at will!
-> - Then, some games may have bugs in the one-click installation and one-click uninstallation (for example, `Baldur’s Gate 3`). If it is found to be ineffective, just manually click uninstall and install.
+> - Then, some games may have bugs in the one-click installation and one-click uninstallation. If it is found to be ineffective, just manually click uninstall and install.
 > - Next, when there is a conflict in the Mod files, you have a manual handling method. For example, if you installed two Mods that modify horses in the "El Elden Ring" Mod, but only one Mod can work theoretically. You can reinstall the Mod that you want to take effect, and it will overwrite the other Mod.
 >   - I might implement automatic handling of such conflicts in the future, but currently, you can only handle them manually.
 >   - Just remember that the last installed Mod will definitely work.
@@ -70,12 +70,11 @@ You only need to click this switch under the 'status', to install and uninstall 
 > The step of changing the status from 'uninstalled' to 'installed' is called 'install'.
 > The step of changing the status from 'installed' to 'uninstalled' is called 'uninstall'.
 
-![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5e252a3cab.png)
+![Picture](https://mod.3dmgame.com/static/upload/mod/202309/MOD6503d1c326a79.png)
 
-In some games, during the installation process, a box will pop up asking you to download the pre-requisites. In this case, you generally simply click 'OK'. I tested it and found that it seems to pop up multiple times, but it's not a big problem, just click 'OK' every time.
+In some games, during the installation process, a box will pop up asking you to download the pre-requisites. In this case, you generally simply click 'OK'.
 
 ![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5e18b7f33d.png)
-![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5e1eae2512.png)
 
 ### Start the game
 GMM can directly start the game, so that you can play directly without switching screens to other places.
