@@ -29,7 +29,7 @@ But you can check through the following methods whether you have been hacked by 
 * Even if there are Chinese characters and spaces, there should be no problem (in theory).
 
 ### How to run
-After you finish the installation, you can find the GMM program running icon on the desktop and in the Win menu.
+After you finish the installation, you can find the GMM program running icon on the desktop and in the Win menu.  
 ![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5b0799441f.png)
 ![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5b053047cb.png)
 
