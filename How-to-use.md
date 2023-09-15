@@ -33,11 +33,11 @@ After you finish the installation, you can find the GMM program running icon on 
 ![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5b0799441f.png)
 ![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5b053047cb.png)
 
-Run it normally.
+Run it !
 
-When you open it, the first thing is to click on the settings, find the `Mod storage location`, change it to any other path, by default it will be in the `My Documents/Gloss Mod Manager` on the C drive, but here will store the downloaded compressed files, Mods added to the manager, and software update-related files will be stored here. The option `Add to manager after download` is recommended to be turned on, as for the language and boot, you can set it according to your own needs.
+When you open, first  to the "settings/设置", find the `Mod storage`, change it to any other path, by default it will be in the `My Documents/Gloss Mod Manager` on the C drive, but here will store the downloaded compressed files, Mods added to the manager, and software update-related files will be stored here. The option `Add to manager after download` is recommended to be turned on, as for the language and boot, you can set it according to your own needs.
 
-![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5b12f7383c.png)
+![Picture](https://mod.3dmgame.com/static/upload/mod/202309/MOD6503c6a0158fc.png)
 
 ### Set up Game Management
 
