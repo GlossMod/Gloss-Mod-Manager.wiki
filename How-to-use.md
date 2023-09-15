@@ -83,6 +83,7 @@ The normal game does not necessarily need to be launched through the manager to 
 Except for the following games:
 - Elden Ring (Only supports mods for Steam version
 - Stardew Valley
+- Starfield (SfSE tools )
 
 ### Manual Installation of Mods
 
