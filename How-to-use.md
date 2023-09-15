@@ -35,16 +35,16 @@ After you finish the installation, you can find the GMM program running icon on 
 
 Run it !
 
-When you open, first  to the "settings/设置", find the `Mod storage`, change it to any other path, by default it will be in the `My Documents/Gloss Mod Manager` on the C drive, but here will store the downloaded compressed files, Mods added to the manager, and software update-related files will be stored here. The option `Add to manager after download` is recommended to be turned on, as for the language and boot, you can set it according to your own needs.
+When you open, first  to the "settings/设置", find the `Mod storage`, change it to any other path, by default it will be in the `My Documents/Gloss Mod Manager` on the C drive, but here will store the downloaded compressed files, Mods added to the manager, and software update-related files will be stored here. The option `Automatically add to manager after download` is recommended to be turned on, as for the language and boot, you can set it according to your own needs.
 
 ![Picture](https://mod.3dmgame.com/static/upload/mod/202309/MOD6503c6a0158fc.png)
 
-### Set up Game Management
+### Select Game
 
-After setting up the manager, find `Manage`, click `Select Game`, then find your game launcher, if your game is downloaded from Steam, the manager will automatically locate to the Steam game installation directory. 
+After setting up the manager, find `Manager`, click `Select Game`, then find your game launcher in folder, if your game is downloaded from Steam, the tools will automatically locate to the Steam game installation directory. 
 Here, I take the game "Baldur’s Gate 3" as an example.
 
-![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5da46ef8af.png)
+![Picture](https://mod.3dmgame.com/static/upload/mod/202309/MOD6503cc8fdb273.png)
 
 ### Add Mod to the manager
 
