@@ -49,10 +49,10 @@ Here, I take the game "Starfield" as an example.
 ### Add Mod to GMM
 
 1. Download Mod externally and add it to GMM
-    * Plan A: Click the Import Mod button at the top, select the Mod zip file you downloaded, click `Open`, and you can add it to the manager for management and installation.
-    * Plan B: Drag and drop the compressed package into the manager, and you can add it to the manager for management and installation.
-    * Also, the compressed file formats currently supported by us are .zip .rar .7z and the GMM package format .gmm type files.
-    * If the Mod you downloaded is not a compressed package, it is recommended to manually compress it into a compressed package for management.
+    * Plan A: Click `Import Mod` button , select you Mod's zip file.
+    * Plan B: Drag and drop the compressed package into here.
+    * Also, GMM supported  .zip .rar .7z and .gmm files.
+    * If the Mod you downloaded is not a zip package, it is recommended to manually compress it into a compressed package.
     ![](https://mod.3dmgame.com/static/upload/mod/202309/MOD6503cd7483f02.png)
 
 
