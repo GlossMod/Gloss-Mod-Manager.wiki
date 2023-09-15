@@ -4,7 +4,7 @@
 I started developing this Mod manager in June this year.
 There are two purposes:
 1. Lower the threshold for using Mods, so more players will not give up on the fun of Mod because they don't know how to install it.
-2. As the largest (self-proclaimed) Mod resource website in China, how can there be no official tool of its own?
+2. As the largest Mod resource website in China (claim to be) , how can there be no tool of its own?
 
 So, GMM was born.
 
@@ -20,7 +20,7 @@ But you can check through the following methods whether you have been hacked by 
 - GMM will not and does not need to request **administrator permission** from your computer during installation, use or operation (<span style="color: #55ffef;">except when you choose "install for all users" or install to the "Program Files" directory on the disk during installation</span>)
 - GMM passed the virus scan verification of [ViruStotal](https://www.virustotal.com/gui/home/upload). You can upload the files you downloaded to ViruStotal to perform virus scanning. If any item turns red, please delete it immediately and re-download it from the links I provided above.
 
-![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5ae5a7e2a0.png)
+![Picture](https://mod.3dmgame.com/static/upload/mod/202309/MOD6503c7ddc3a5f.png)
 
 ### How to install?
 * Just run the downloaded `Gloss Mod Manager_1.*.*.exe` program,
