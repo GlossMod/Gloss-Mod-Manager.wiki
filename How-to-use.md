@@ -42,27 +42,20 @@ When you open, first  to the "settings/设置", find the `Mod storage`, change i
 ### Select Game
 
 After setting up the manager, find `Manager`, click `Select Game`, then find your game launcher in folder, if your game is downloaded from Steam, the tools will automatically locate to the Steam game installation directory. 
-Here, I take the game "Baldur’s Gate 3" as an example.
+Here, I take the game "Starfield" as an example.
 
 ![Picture](https://mod.3dmgame.com/static/upload/mod/202309/MOD6503cc8fdb273.png)
 
 ### Add Mod to the manager
 
-You need to import the Mod into the manager before you can start installing the Mod, which can be added in the following ways
-1. Download and install through the manager:
-   - In the manager, find `Browse`. As long as you have selected the managed game, you can search, filter, find, and download the Mod you want here. After clicking the download button, it will be automatically added to the download list and automatically added to the manager after download.
-2. Browse from the Mod station and download via manager:
-   - Open the [Baldur's Gate 3] section of the Mod Station (https://mod.3dmgame.com/baldursgate3), find the Mod you want here, then click the `One-click Installation` next to the download button, the browser will ask if you want to open GMM, choose `Open Gloss Mod Manager`.
-   - If each pop-up window is troublesome, you can check `Always allow mod.3dmgame.com to open this type of link in associated applications`.
-     ![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5dbe7a306c.png)
-   - Then the manager will automatically download and add the Mod to the manager list.
-3. Download Mod externally and add it to the manager:
-   - It is inevitable that you won't find the Mod you want in the Mod station, don’t worry, we also support Mods downloaded from other places.
-   - Method A: Click the `Import Mod` button at the top, select the Mod zip file you downloaded, click `Open`, and you can add it to the manager for management and installation.
-   - Method B: Drag and drop the compressed package into the manager, and you can add it to the manager for management and installation.
-   - Also, the compressed file formats currently supported by us are .zip .rar .7z and the GMM package format .gmm type files.
-   - If the Mod you downloaded is not a compressed package, it is recommended to manually compress it into a compressed package for management.
-     ![Picture](https://mod.3dmgame.com/static/upload/mod/202308/MOD64d5dceed2918.png)
+1. Download Mod externally and add it to the manager
+    * It is inevitable that you won't find the Mod you want in the Mod station, don’t worry, we also support Mods downloaded from other places.
+    * Method A: Click the Import Mod button at the top, select the Mod zip file you downloaded, click `Open`, and you can add it to the manager for management and installation.
+    * Method B: Drag and drop the compressed package into the manager, and you can add it to the manager for management and installation.
+    * Also, the compressed file formats currently supported by us are .zip .rar .7z and the GMM package format .gmm type files.
+    * If the Mod you downloaded is not a compressed package, it is recommended to manually compress it into a compressed package for management.
+
+![](https://mod.3dmgame.com/static/upload/mod/202309/MOD6503cd7483f02.png)
 
 ### Install and Uninstall Mod
 
