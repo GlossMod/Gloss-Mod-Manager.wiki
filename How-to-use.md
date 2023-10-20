@@ -13,7 +13,6 @@ So, GMM was born.
 At present, the available download channels maintained by me are as follows:
 - [3DM Mod](https://mod.3dmgame.com/mod/197445)
 - [GitHub](https://github.com/GlossMod/Gloss-Mod-Manager-info/releases)
-- [Nexus Mods](https://www.nexusmods.com/starfield/mods/2464)
 
 In addition, others are not released by me. If you downloaded from other places, I cannot guarantee whether there are Trojan viruses in your file,
 But you can check through the following methods whether you have been hacked by Trojans:
