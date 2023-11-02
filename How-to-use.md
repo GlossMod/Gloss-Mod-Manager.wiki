@@ -116,4 +116,4 @@ This question counts as the most frequently asked by me, usually divided into th
   - Solution: Start the game with the manager.
 
 - Assured that everything is fine, but the Mod is still invalid
-  - It may be a problem with the manager. Join the group and give me detailed feedback on the problem. Feedback group: 825182128
+  - It may be a problem with the manager. Join the group and give me detailed feedback on the problem. [Discord](https://discord.gg/TF46tu7Upw)
